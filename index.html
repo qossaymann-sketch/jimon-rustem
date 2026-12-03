@@ -225,6 +225,7 @@ footer a{color:#fff;font-weight:600}
 .lang button[aria-pressed=true]{background:var(--g);color:#fff}
 @media(max-width:380px){.lang button{min-width:36px;padding:0 5px;font-size:12px}.brand small{display:none}}
 .five{flex-wrap:wrap;row-gap:2px}.five b{margin-left:auto}
+.brand b{white-space:nowrap;font-size:14px}.brand span{min-width:0;overflow:hidden}.brand b{display:block;overflow:hidden;text-overflow:ellipsis}@media(max-width:400px){.brand img{display:none}.brand b{font-size:13px}}@media(max-width:420px){.brand small{display:none}}
 </style>
 </head>
 <body>
@@ -234,7 +235,7 @@ footer a{color:#fff;font-weight:600}
     <button class="icon" id="menuBtn" aria-label="Мәзір" aria-controls="side" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
-    <a class="brand" href="#top" aria-label="Басты бет"><img src="https://jimon-site.vercel.app/img/logo.png" alt=""><span><b>JIMON</b><small data-ru="каталог партнёра">серіктес каталогы</small></span></a>
+    <a class="brand" href="#top" aria-label="Басты бет"><img src="https://jimon-site.vercel.app/img/logo.png" alt=""><span><b>RUSTEM H.</b><small data-ru="каталог партнёра">серіктес каталогы</small></span></a>
     <nav class="desknav" aria-label="Бөлімдер">
       <a href="#catalog">Каталог</a><a href="#about" data-ru="О компании">Компания туралы</a><a href="#reviews" data-ru="Отзывы">Пікірлер</a>
     </nav>
@@ -249,7 +250,7 @@ footer a{color:#fff;font-weight:600}
 <div class="side" id="side" aria-hidden="true">
   <div class="shade" data-sclose></div>
   <nav aria-label="Мәзір">
-    <div class="head"><a class="brand" href="#top" data-sclose><img src="https://jimon-site.vercel.app/img/logo.png" alt=""><span><b>JIMON</b><small data-ru="каталог партнёра">серіктес каталогы</small></span></a><button class="x" data-sclose aria-label="Жабу">×</button></div>
+    <div class="head"><a class="brand" href="#top" data-sclose><img src="https://jimon-site.vercel.app/img/logo.png" alt=""><span><b>RUSTEM H.</b><small data-ru="каталог партнёра">серіктес каталогы</small></span></a><button class="x" data-sclose aria-label="Жабу">×</button></div>
     <ul>
       <li><a href="#catalog" data-cat="all" data-sclose><span data-ru="🛍️ Все товары">🛍️ Барлық өнімдер</span></a></li>
       <li><a href="#catalog" data-cat="health" data-sclose><span data-ru="🌿 Здоровье">🌿 Денсаулық</span></a></li>
@@ -344,7 +345,7 @@ footer a{color:#fff;font-weight:600}
 
 <footer><div class="wrap">
   <span data-ru="Независимый партнёр: Рустем · Бесплатная доставка по Казахстану · 02.12.2026">Тәуелсіз серіктес: Рустем · Қазақстан бойынша жеткізу тегін · 02.12.2026</span>
-  <span>WhatsApp: <a id="waFoot" href="#" target="_blank" rel="noopener">+7 707 820 23 75</a></span>
+  <span>WhatsApp: <a id="waFoot" href="#" target="_blank" rel="noopener">+7 707 820 23 76</a></span>
   <span><span data-ru="Отзывы: ">Пікірлер: </span><a href="https://t.me/jimongroupqaz" target="_blank" rel="noopener">t.me/jimongroupqaz</a></span>
 </div></footer>
 
@@ -377,7 +378,7 @@ footer a{color:#fff;font-weight:600}
 
 <script>
 {
-const PHONE = "77078202375";
+const PHONE = "77078202376";
 const REF = "https://classone.jinmu10a.com/#/pages/login/register?share_code=1110137830&is_share=1";
 
 /* t: health/beauty, set: жиынтық, p1/p5 — жеткізумен бағалар */
@@ -488,8 +489,8 @@ const tg=n=>Math.round(n).toLocaleString("ru-RU").replace(/\s/g," ")+" ₸";
 const img=p=>`https://jimon-site.vercel.app/img/p/${p.id}.jpg`;
 const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
 let cat="all",q="",cart={};
-try{cart=JSON.parse(localStorage.getItem("cart_77078202375")||"{}")||{}}catch(e){cart={}}
-const save=()=>{try{localStorage.setItem("cart_77078202375",JSON.stringify(cart))}catch(e){}};
+try{cart=JSON.parse(localStorage.getItem("cart_77078202376")||"{}")||{}}catch(e){cart={}}
+const save=()=>{try{localStorage.setItem("cart_77078202376",JSON.stringify(cart))}catch(e){}};
 const key=(id,v)=>id+":"+v;
 const line=k=>{const[id,v]=k.split(":");const p=P.find(x=>x.id===id);if(!p||(v==="5"&&!p.p5))return null;
   return{p,v,price:v==="5"?p.p5:p.p1,label:v==="5"?T("5 қорап","5 коробок"):(p.u||T("1 дана","1 шт"))}};
